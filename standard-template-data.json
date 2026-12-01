@@ -1,0 +1,3783 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-01T08:04:25.469256697Z",
+    "templateType": "trip_c2",
+    "propertyId": "fdff8508-0ad4-4941-9455-7bc6967a1acb",
+    "homepageId": "01a20d3a-87b7-703b-8d97-44ab552789e3"
+  },
+  "property": {
+    "id": "fdff8508-0ad4-4941-9455-7bc6967a1acb",
+    "name": "제주 컨트리팜펜션",
+    "nameEn": "Jeju CountryFarmpension",
+    "description": "광치기해변 차량 10분거리에 위치해있는 서귀포 성산에 위치한 제주 컨트리팜 펜션입니다.성산일출봉 차량 6분거리에 있습니다.",
+    "subtitle": "",
+    "address": "제주특별자치도 서귀포시 성산읍 서성일로1010번길 63 제주 컨트리팜펜션",
+    "latitude": 33.4390085948428,
+    "longitude": 126.891463039683,
+    "contactPhone": [
+      "010-3692-0555"
+    ],
+    "contactEmail": "",
+    "checkin": "15:00",
+    "checkout": "10:00",
+    "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 10시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후에 도착하실 경우 미리 연락바랍니다.",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 10시 00분\n- 입실 마감시간: 22시 00분\n※ 저녁 10시 이후에 도착하실 경우 미리 연락바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 영유아 기준인원 포함 및 추가요금 발생\n※ 최대인원 초과입실 불가\n\n[공용바베큐]\n- 바베큐 형태: 숯불 솥뚜껑 바베큐\n- 이용 요금: 2인기준 15,000원 (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 23:00\n※ 숯/그릴 개인지참 불가\n※ 매주 목요일 이용 불가\n※ 기본양념 제공 안함 / 개인지참 필수\n※ 준비시간: 입실 전 사전예약 필수\n※ 추가인원은 펜션 문의 필수\n\n[조식 서비스]\n- 메뉴: 한식(김치찌개or고등어조림or카레/랜덤)\n- 이용 요금: 1인 5천원 (1박기준/현장결제)\n- 이용 시간: 08:00~09:00\n- 이용 장소: 객실로 가져다드림\n※ 메뉴는 상황에 따라 변경될 수 있음\n\n[부대시설]\n[조식 무료제공 리뷰 EVENT]\n- 어플 내 제주 컨트리팜 펜션 예약 후 입실\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 신양해수욕장 차량 13분 거리 위치\n- 마트: 하나로마트 성산일출봉농협본점 (차량 5분)\n- 편의점: GS25 수산삼거리점 (차량 1분)\n\n[주차장]\n- 주차장 보유\n\n[픽업]\n- 픽업 종류: 자체픽업\n※ 성산읍내에서는 인원수 제한 없이 가능\n※ 사전예약 및 문의 필수 (미예약 시 이용 불가)",
+    "reservationGuide": "",
+    "province": "도/시",
+    "city": "시/군/구",
+    "domain": "countryfarm.kr",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/3073",
+    "ybsId": "65267",
+    "tripPropertyId": "3073",
+    "partnerType": "sales_agency",
+    "tripProviderName": "트립일레븐",
+    "amenities": [
+      "주차장"
+    ],
+    "nearbyAttractions": [
+      "해수욕장"
+    ],
+    "services": [
+      "조식(유료)"
+    ],
+    "propertyThemes": [ ],
+    "propertyTypes": [ ],
+    "businessInfo": {
+      "businessName": "컨트리팜",
+      "businessNumber": "616-04-57382",
+      "representativeName": "김복열",
+      "businessAddress": "제주특별자치도 서귀포시 성산읍 서성일로 1010번길 63",
+      "businessPhone": "",
+      "businessEmail": "jeju1921@naver.com",
+      "businessType": "corporate",
+      "businessCategory": "숙박업",
+      "eCommerceRegistrationNumber": ""
+    },
+    "contractInfo": {
+      "contractStartDate": "2025-09-10T00:00:00.000Z",
+      "contractEndDate": "2025-09-12T00:00:00.000Z",
+      "contractStatus": "active",
+      "contactName": "담당자명",
+      "contactEmail": "담당자 이메일",
+      "contactPhone": "담당자 전화번호",
+      "paymentTerms": null,
+      "cancellationPolicy": null,
+      "bankName": "은행명",
+      "accountNumber": "계좌번호",
+      "accountHolder": "예금주",
+      "commissionRate": 0,
+      "securityDeposit": 0
+    },
+    "facilities": [
+      {
+        "id": "8faf3714-ec86-4013-b5f3-ffd56c177866",
+        "name": "공용바베큐",
+        "description": "",
+        "usageGuide": "- 바베큐 형태: 숯불 솥뚜껑 바베큐\n- 이용 요금: 2인기준 15,000원 (1박기준/현장결제)\n- 이용 시간: 입실 후 ~ 23:00\n※ 숯/그릴 개인지참 불가\n※ 매주 목요일 이용 불가\n※ 기본양념 제공 안함 / 개인지참 필수\n※ 준비시간: 입실 전 사전예약 필수\n※ 추가인원은 펜션 문의 필수",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a20d43-528f-7689-acd2-13153cf17464",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/8faf3714-ec86-4013-b5f3-ffd56c177866/main/1795518845077-2buosgcc27.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d43-52a2-735c-b949-f3a5b0c3787b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/8faf3714-ec86-4013-b5f3-ffd56c177866/main/1795518845077-h3ph15zgbd.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d43-52a0-7361-bf4b-a098acc19e8d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/8faf3714-ec86-4013-b5f3-ffd56c177866/main/1795518845077-ftpcpnnq44.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a20d3a-7bc1-789d-ab40-48cb6108dc64",
+        "name": "조식 서비스",
+        "description": "",
+        "usageGuide": "- 메뉴: 한식(김치찌개or고등어조림or카레/랜덤)\n- 이용 요금: 1인 5천원 (1박기준/현장결제)\n- 이용 시간: 08:00~09:00\n- 이용 장소: 객실로 가져다드림\n※ 메뉴는 상황에 따라 변경될 수 있음",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a20d3a-8129-7a78-9dcf-c72ac9e886ad",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20d3a-7bc1-789d-ab40-48cb6108dc64/main/1795518266992-gs4b6hafen.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d3a-813e-7e7a-ad73-059f4dd74485",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20d3a-7bc1-789d-ab40-48cb6108dc64/main/1795518267200-36m5lzjsos.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d3a-816b-77b3-9918-5077a32325e8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a20d3a-7bc1-789d-ab40-48cb6108dc64/main/1795518267055-atf231kmmo.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "7a9859e3-ede4-4d03-8977-016c1ec5cd2c",
+        "name": "편의 및 주변 시설",
+        "description": "",
+        "usageGuide": "- 와이파이 보유\n\n- 신양해수욕장 차량 13분 거리 위치\n- 마트: 하나로마트 성산일출봉농협본점 (차량 5분)\n- 편의점: GS25 수산삼거리점 (차량 1분)",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a20d3a-80a9-749a-b699-bab5f6b0a2c8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a9859e3-ede4-4d03-8977-016c1ec5cd2c/main/1795518266862-3re7chrgwr.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d3a-80c5-7521-b60d-d0e6bae8450b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a9859e3-ede4-4d03-8977-016c1ec5cd2c/main/1795518266991-hysvcyjlaz.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d3a-8154-704f-b238-acf3b27b9c62",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a9859e3-ede4-4d03-8977-016c1ec5cd2c/main/1795518267060-88rhsz5hoa.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a20d44-6b13-7d93-a4a1-64c301b8115e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/7a9859e3-ede4-4d03-8977-016c1ec5cd2c/main/1795518917026-kgdwab37ih.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "refundPolicies": [
+      {
+        "refundProcessingDays": 10,
+        "refundRate": 100
+      },
+      {
+        "refundProcessingDays": 9,
+        "refundRate": 90
+      },
+      {
+        "refundProcessingDays": 8,
+        "refundRate": 80
+      },
+      {
+        "refundProcessingDays": 7,
+        "refundRate": 70
+      },
+      {
+        "refundProcessingDays": 6,
+        "refundRate": 60
+      },
+      {
+        "refundProcessingDays": 5,
+        "refundRate": 50
+      },
+      {
+        "refundProcessingDays": 4,
+        "refundRate": 40
+      },
+      {
+        "refundProcessingDays": 3,
+        "refundRate": 30
+      },
+      {
+        "refundProcessingDays": 2,
+        "refundRate": 20
+      },
+      {
+        "refundProcessingDays": 1,
+        "refundRate": 10
+      },
+      {
+        "refundProcessingDays": 0,
+        "refundRate": 0
+      }
+    ],
+    "refundSettings": {
+      "customerRefundNotice": "",
+      "immediateRefundEnabled": true,
+      "immediateRefundTimeLimit": "60",
+      "immediateRefundMinuteLimit": "10",
+      "sameDayReservationHourLimit": "0"
+    },
+    "images": [
+      {
+        "thumbnail": [
+          {
+            "id": "569c33f5-9ce8-433f-b007-cf00f6273d9a",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/8SIbtyJO0QMi.JPG",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "exterior": [
+          {
+            "id": "66eb6d2f-b149-440e-9fba-4a14469a29be",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/fZGy8MjJAEXa.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "ea469b61-9af8-4442-a81b-84ccf46418f2",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/67qiKmFHpeQI.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "b7902309-f048-4ca6-b6ce-05040282529d",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/KDJxrjGLzO0N.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "4a84da0e-65fd-488c-991c-37cc08ce0b42",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/kjdsM9n3JiRD.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "3c5c31e2-fce0-4395-a87f-463c49b9fec4",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/8uMidCBVbUJL.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "56017a15-ddca-4b26-8f41-79d3b52c4c3d",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/sz8UfGTc9o7r.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "aebc041c-b590-4a6c-ab64-acc74c580816",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/1uc2dgBopVLK.JPG",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "e6fe954b-9322-4b86-be14-d7c48e4fd0a4",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/PfqySkzZ3v2G.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "9068452f-141d-4317-b3b9-8905d7926a55",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/O0Sh3aHuA41i.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "0c3e5fa1-720f-4209-ab45-98e641b9abc2",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/a4StyMGBvcub.jpg",
+            "sortOrder": 11,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "1c62ec8f-4bf3-4ecb-ac6b-6fd81a89ce27",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/81WbnZm3QOV4.jpg",
+            "sortOrder": 12,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "5db84ded-11df-4200-9981-1be3aab6e3c6",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/RWSzFOdQCTHk.jpg",
+            "sortOrder": 13,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "8ca9aa5b-5370-4765-93ce-d403b848fd0c",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/rTUZKH1vd5Xb.jpg",
+            "sortOrder": 14,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "55179cc6-43b2-466c-b2d2-ff4148f9c515",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2022/10/26/cknQKJRDHIa6.jpg",
+            "sortOrder": 15,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ],
+        "surrounding": [ ],
+        "commonArea": [ ]
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "f437228d-d551-49f0-aa79-09bd062d62e5",
+      "name": "Small Room",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\n6.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,침대방,전기밥솥,와이파이,샴푸,린스,냉장고,타월,욕실용품,VOD,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "원룸형: 침대룸+주방+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 19.83,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "VOD",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-717b-7843-8e07-8ac3c565c54c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/5mGeSLZHYuI6.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-717d-7d53-9b0a-8bfc8faa59b6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/NlLspiRwbExM.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7180-7096-8751-44a93dbd38d7",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/E7jZNR9YGbcm.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7180-73bd-8e0f-189b2452979c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/p0fah12RI5mY.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7180-7652-8780-f4d30d046d0e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/3sjrcHlZhYmU.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7180-77fa-b0e5-a9c903cdb743",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/z3y5P7q4V2iN.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7180-78bb-902e-b8b1b58a2e5d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/hZoKqLYimxaj.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+      "name": "Big Room 101호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\n9.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,침대방,전기밥솥,와이파이,샴푸,린스,냉장고,타월,욕실용품,VOD,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "원룸형: 침대룸+주방+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 29.75,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "VOD",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-7696-7ff2-8adb-f6d4a9865a9f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/IeLExGzDpSPW.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-7697-76fd-8d32-3b7ff9bc91aa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/SbY93zXoHe6P.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7697-7920-9656-6263a01427e6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/OJ4WtVgXI5w7.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7697-7c56-89bf-5c5ed3abf129",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/HKjCsW8I2RSG.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7697-7f9b-9625-ff91f6b79610",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/oWnUFkQZrYNX.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7698-7100-8a0b-244be39615c3",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/JDdineyrbu5j.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+      "name": "Big Room 102호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\n9.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,침대방,전기밥솥,와이파이,샴푸,린스,냉장고,타월,욕실용품,VOD,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "원룸형: 침대룸+주방+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 29.75,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "VOD",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-7b40-7abf-853b-6f7764e1bc9c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/cWnM3FfUHukj.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-7b41-7275-abc9-669515251f17",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/ozgCekYBtEKT.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7b41-736f-ab9e-fb0757ee6f07",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/AYoBxbOtpa50.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7b41-74f4-be12-ec11947e3316",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/PSXhE4U1eFJf.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7b41-7890-af80-8b28ae9ff1f4",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/X4CaochFkv0M.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7b41-792e-85e6-07aa5937d824",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/cltKbkQS2poJ.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+      "name": "Big Room 103호",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1\n9.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,침대방,전기밥솥,와이파이,샴푸,린스,냉장고,타월,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "원룸형: 침대룸+주방+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 29.75,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-7ec8-72b0-8c68-4deced590015",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/XiJlIzYOx9aG.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-7ec8-7909-9148-882cb435e1a0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/JiS80OXHmnfY.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7ec8-7b02-b064-c07a208e401e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/51D8nRvgbTXJ.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7ec8-7be1-9d8a-a1355d8497bb",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/UTASDyh7ZV9o.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7ecb-7a6e-9e53-b04ef5560f7c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/85CESgFHe1h3.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7ecb-7c48-b5de-ff7038cd6aaa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/2lLGRJTrD7aM.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-7ecb-7f0f-ab1a-eb9f2cc7dbfd",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/z8c0BwCK7QDR.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 4
+    },
+    {
+      "id": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+      "name": "Star small room",
+      "description": "분리형+복층형, 거실1+침대룸(더블침대2)+주방1+화장실2\n21.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,전기밥솥,와이파이,샴푸,린스,냉장고,타월,욕실용품,VOD,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "복층형:\r\n1층: 거실(침대1)+주방+화장실\r\n2층: 침대룸+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 69.42,
+      "baseOccupancy": 4,
+      "maxOccupancy": 6,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 2,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "VOD",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "복층",
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-8634-74a1-a4de-8d363b6053b6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/tC8TozARmi4j.jpg",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-8634-758b-8d9c-63b2678af131",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/o9cPnzI0OR1t.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-76aa-be75-b29ba81096f0",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/PbfB429CZFMz.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7792-894c-add0ca12f6fa",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/zUvnQiFR3WS9.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7875-8d1b-5e4ff74454a9",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/zancl0g7oXYM.jpg",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7945-ace5-0606eedafb72",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/6Lpz9sM8wWNd.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7a90-a53e-d9624e0e6d86",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/gDQKiGYhOuek.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7b67-b925-aea5ade3d0f2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/MWfvmSPx2y91.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7bd7-9186-213c92fd2e13",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/RHMLE8XgZ3Ti.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8634-7d39-abb4-ce2670846a7e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/3lnkrAjKDbzN.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 5
+    },
+    {
+      "id": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+      "name": "Star big room",
+      "description": "분리형+복층형, 거실1+침대룸(더블침대1)+침대룸(더블침대1)+침대룸(더블침대1)+주방1+화장실2\n29.00평\n인덕션,TV,금연,커피포트,드라이기,바디워시,에어컨,전기밥솥,와이파이,샴푸,린스,냉장고,타월,침대방,욕실용품,VOD,무선인터넷",
+      "roomInfo": "",
+      "usageGuide": "복층형:\r\n1층: 침대룸+거실+주방+화장실\r\n2층: 침대룸2+화장실\r\n\r\n# 인원추가시 (1박기준/현장결제)\r\n영유아포함 : 1인당 1만 5천원 \r\n※ 영유아 기준인원 포함 및 추가요금 발생\r\n※ 최대인원 초과입실 불가",
+      "group": null,
+      "size": 95.87,
+      "baseOccupancy": 6,
+      "maxOccupancy": 12,
+      "totalRoomCount": {
+        "bedroom": 3,
+        "bathroom": 2,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "헤어드라이어",
+        "수건",
+        "에어컨",
+        "TV",
+        "무선인터넷",
+        "전기밥솥",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "린스",
+        "바디워시",
+        "무료 WiFi",
+        "인덕션",
+        "VOD",
+        "욕실용품"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "복층",
+        "분리형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "10:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [
+            {
+              "id": "01a18c5c-8ad9-7554-a7fa-29dd4dc81d92",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/CxUhKrcmTF1o.JPG",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "interior": [
+            {
+              "id": "01a18c5c-8ad9-76f0-a928-10c57c9b2d27",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/rXyHNPOq5nKw.jpg",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ad9-78be-bae1-3a2b7174a962",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/KJwknmUWXiM8.jpg",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ad9-7b8b-885e-1ad34df3d64c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/S8NTatWF0mHE.jpg",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ad9-7d26-a13b-3cf0400b4454",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/zvRXkKo9l5gD.JPG",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-703e-bda3-6e87343bc986",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/otxiYq6wks0P.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7648-96b4-1184327d0e9b",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/7ZthxriGNl5O.jpg",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7805-bccc-6c40ca6e238d",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/wM5IndeOZL3y.jpg",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7ab0-8f34-03efe6e69fbf",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/38lCgbaFcJdZ.jpg",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7b5e-9f79-46175d230fc8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/L35OYVucp4Xa.jpg",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7cd5-89fa-76f006dc0a19",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/kxl9rdwmhYHZ.jpg",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae6-7eec-bea5-aea8531bdc47",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/KujVJ3O1xtRG.jpg",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae7-7152-afb1-fd3220089d3e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/FbivdtCPZULz.jpg",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae7-72af-948f-aa4eb410de8f",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/cZRiSmCq4G6O.JPG",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a18c5c-8ae7-734f-8bac-cec1c2df0929",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2022/10/26/Ym1C2ToQEcv7.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            }
+          ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 6
+    }
+  ],
+  "homepage": {
+    "id": "01a20d3a-87b7-703b-8d97-44ab552789e3",
+    "domain": "countryfarm.kr",
+    "templateType": "trip_c2",
+    "images": [
+      {
+        "logo": [
+          {
+            "id": "01a20d3a-b5a3-75c4-a698-bddcb1417c90",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/logo/1795518270166-w4b8v8lox3.png",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "제주 컨트리팜펜션",
+      "description": "광치기해변 차량 10분거리에 위치해있는 서귀포 성산에 위치한 제주 컨트리팜 펜션입니다.성산일출봉 차량 6분거리에 있습니다.",
+      "keywords": "서귀포펜션,서귀포바베큐펜션,제주도펜션,제주도바베큐펜션,제주펜션,제주바베큐펜션",
+      "naverSiteVerification": "256c5cb64565ab70b6cbd3f3f9f309d7a7886f1d",
+      "googleSiteVerification": "wfNlRAZJCxUGYef_WsE6LwIwx-EpRuxRfjWzucYRwAM"
+    },
+    "socialLinks": {
+      "facebook": null,
+      "instagram": null,
+      "blog": null,
+      "youtube": null
+    },
+    "customFields": {
+      "pages": {
+        "index": {
+          "sections": [
+            {
+              "hero": {
+                "title": "CountryFarm",
+                "images": [
+                  {
+                    "id": "01a20d3a-b5a6-78de-ba8f-76b0b95dc434",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270184-ji13yl0yii.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5a3-73b7-84bb-ada25ec67097",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270187-vn7ezvllah.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5c6-7c5d-a095-88d3c569bac5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270225-yia0v5yfdx.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5c9-7432-86bc-39eb62273b2f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270184-o2yu2un52e.webp",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5c0-717a-8a3c-189c1961b8e6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270189-3949is88n9.webp",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5d1-7631-84e6-363f4d01e7a6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270470-zz5xfw1nb6.webp",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5d6-79bc-9a02-45099fa56c57",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270714-5456czgwva.webp",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5ce-7d1d-a494-1d4352dfe76c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270733-yso6zt8lh5.webp",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5f3-70b6-bc84-0d3d27f48e4d",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270838-8znfei6wvs.webp",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5f3-7d91-95c6-cdda4dfc14a6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_hero/1795518270861-ge01eeo5ja.webp",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": "여유로움과 편안함이 있는 곳, - CountryFarm"
+              },
+              "closing": {
+                "title": "Healing & Repose",
+                "images": [
+                  {
+                    "id": "01a20d3a-b62e-72d3-9a1c-fbf83948c0ca",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_closing/1795518271591-lphwdl4ted.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": "여유로움과 편안함이 있는곳, 제주 컨트리팜펜션입니다."
+              },
+              "essence": {
+                "title": "Room's Preview",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "gallery": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b5f3-7163-a6ec-81796df28e21",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518270930-thvjc7n3zk.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5fd-7c6d-80dd-718624ad8629",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518270929-dtwuuu6kxn.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b5ff-767d-afa6-89078622df8f",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518271076-f3l60vv0tc.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b600-7179-a32f-b570350daf20",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518271237-l0gfo7d2ez.webp",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b621-753c-a123-c360d5d811d0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518271288-ujnyqm4p07.webp",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b623-7f06-9a17-c867f4150145",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_gallery/1795518271296-uuvsxxof77.webp",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "signature": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b620-7c12-85c4-05f9244d814c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_signature/1795518271373-f54l4zycv9.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b627-71ae-8c78-aecd01f24d04",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_signature/1795518271466-14qit0wxj0.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b627-7c95-8c24-90ae34ea6c59",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/index_signature/1795518271544-g78wxhv6rn.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "directions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "Traffic Info",
+                "images": [
+                  {
+                    "id": "01a20d3a-b73d-766c-b0b8-d96f5a4b4101",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/directions_hero/1795518274521-mbyqe82cgu.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "notice": {
+                "title": "자가용 이용시",
+                "description": "※ 네비게이션에 아래 주소를 검색해주세요.\n지번 주소 : 제주특별자치도 서귀포시 성산읍 수산리 168-1\n도로명 주소 : 제주특별자치도 서귀포시 성산읍 서성일로1010번길 63"
+              }
+            }
+          ]
+        },
+        "main": {
+          "sections": [
+            {
+              "hero": {
+                "title": "Hello, CountryFarm",
+                "images": [
+                  {
+                    "id": "01a20d3a-b650-789f-aa69-ca8924a43abe",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518271855-sr2aij6v2m.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b650-723b-82af-4aa83cbd3abb",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518271880-j7j88aaqox.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b653-73cb-b54b-fee8148c5cd0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518271919-ujvhliulap.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b655-72fd-95f1-d1e3f0b626d9",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272032-5jmn79cy14.webp",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b656-7470-964d-c4201f4d60ed",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272142-9dfkiq68ks.webp",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b65c-7634-b4c9-fe0c75562163",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272151-rube13pl59.webp",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b67d-7756-bd3b-143cbead7caa",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272219-c8fwsjyyrc.webp",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b67b-77be-85d8-41d9b4126f4c",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272301-rulvbxg7wd.webp",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b687-7f21-8d00-8bb6fbb363e4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_hero/1795518272482-g5jl8n01d5.webp",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "about": [
+                {
+                  "title": "COUNTRYFARM\nABOUT INFO",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b689-7ec6-9886-f98b2561f183",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272597-7wcoo2azwy.webp",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b685-79b5-8475-a72838bc4be6",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272646-xoi2xgffcn.webp",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b688-75d2-a10c-9a25479e9e71",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272718-y3zywnf811.webp",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6aa-7949-8f67-7bfd224a7595",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272775-5mk1ysj17i.webp",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6aa-769b-8e1b-0cd44766299e",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272808-0pbmc7oqhf.webp",
+                      "sortOrder": 4,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6b2-7136-883b-2af7bc0203b5",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272858-gpzc646093.webp",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6b6-7439-814f-f7c1fedcaa2f",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273086-ir7eq1s6x9.webp",
+                      "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6b7-7fd8-83ff-ecc21c5045ff",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273200-d6snnif07l.webp",
+                      "sortOrder": 7,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6b7-7c73-89ed-3a204e860235",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272775-5mk1ysj17i.webp",
+                      "sortOrder": 8,
+                      "description": "img_box",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    },
+                    {
+                      "id": "01a20d3a-b6d5-7e85-b7f9-570edc3d92d2",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518272808-0pbmc7oqhf.webp",
+                      "sortOrder": 9,
+                      "description": "img_box",
+                      "isSelected": true,
+                      "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43"
+                    }
+                  ],
+                  "blockId": "c4ac8d4d-4b57-42a2-bbc6-0f99992a2d43",
+                  "description": "맑고 깨끗한 공기와 드넓은 제주 바다 근처에 있는 제주 컨트리팜펜션은\n고객님만을 위한 여유로운 휴식 공간을 제공합니다.\n\n저 멀리 성산일출봉이 보이는 깨끗한 객실,\n그 안에 준비된 바베큐파티를 즐기고 쌓여있던 피로를 푸시며\n편안하고 안락한 힐링의 시간을 보내시길 바랍니다.\n\n저녁이면 아름다운 노을이 펼쳐지는\n저희 제주 컨트리팜펜션에서 사랑하는 연인, 가족들과 함께\n아름답고 특별한 추억 만들어 가시길 바랍니다."
+                },
+                {
+                  "title": "Landscape",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b6d7-7c42-bdeb-47c58c5290e5",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273590-ii5fvvup2x.webp",
+                      "sortOrder": 10,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b6dc-7ff2-9ad8-d6e16a9e1cfa",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273507-jk5w6kvpuk.webp",
+                      "sortOrder": 11,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b6e0-77de-b16a-55800f4e9c16",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273545-x0k0bpm7ei.webp",
+                      "sortOrder": 12,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b6e2-719f-ad40-01ca7b6fc744",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273616-snmvkvroq8.webp",
+                      "sortOrder": 13,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b6e2-7983-a948-e838d4918113",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273664-cvcc7y5zia.webp",
+                      "sortOrder": 14,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b700-709b-a60f-f02bc1acfad7",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273668-egv9vx46tn.webp",
+                      "sortOrder": 15,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b703-769c-8b3f-2ffd4db0b44d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273962-58czk2wytv.webp",
+                      "sortOrder": 16,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b706-78c5-84d4-1d606d4b8fce",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518274059-mcsb42fi80.webp",
+                      "sortOrder": 17,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b70f-7f55-b5cb-2e3e65cfa737",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518274169-m2brm136sb.webp",
+                      "sortOrder": 18,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b711-7997-ab4a-ef989e2fc91e",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273664-cvcc7y5zia.webp",
+                      "sortOrder": 19,
+                      "description": "img_box",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    },
+                    {
+                      "id": "01a20d3a-b711-7672-9f02-0bc01bdd735b",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/main_about/1795518273668-egv9vx46tn.webp",
+                      "sortOrder": 20,
+                      "description": "img_box",
+                      "isSelected": true,
+                      "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0"
+                    }
+                  ],
+                  "blockId": "d39bd9cf-60cd-4fbe-8cea-9d14a2724da0",
+                  "description": "아름다운 자연 속 위치한\n제주 컨트리팜펜션에서 편안한 휴식,\n행복한 여행 되시기를 바랍니다."
+                }
+              ]
+            }
+          ]
+        },
+        "room": [
+          {
+            "id": "f437228d-d551-49f0-aa79-09bd062d62e5",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "cb18d388-70aa-40ba-a31b-2b7f894d8f7c",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/1.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "a6df56c5-7883-4620-ac96-3e27e9a3c634",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/2.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "4aefbd6e-dd0a-4001-ba70-af6fee4ee4d9",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/3.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "8a8cd4d8-248a-4d83-8344-231a02c76351",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/4.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "c881d792-2343-4586-9da2-e702e90ba1ea",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/5.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "7916bb26-81cd-4c3f-80e6-90ec1eb83c91",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/6.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "f907b4a9-08a1-4e8b-a85b-dc2891474157",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/7.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "c2c50145-e871-4246-8860-3783cd15890a",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/1.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e9b18b9c-3940-4ada-aa2e-8a991e5a053e",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/2.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "4d269fcb-bc9a-47fc-acea-29092cc40f53",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/3.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "800043f7-5d5f-4bd7-8a32-6326164abf5f",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/4.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "b7855961-3bff-4b0c-9a51-38f0b55584ed",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/5.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "9300a073-8381-4255-8380-f97e1a72d667",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/6.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e6c2d378-3b60-412a-a1df-6921cb822d2b",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/7.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "3805f61c-bdcf-495a-9725-12f1e75aefcf",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/1.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "68755e5f-98eb-4531-b1a8-5e5092f21706",
+                      "url": "https://countryfarm.kr/assets/images/room/29719/4.webp",
+                      "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          },
+          {
+            "id": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "813af61a-dd25-40f6-aec3-d8ccab203417",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/1.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "b19ef8e6-38a1-4717-a3d8-bab06c811f0f",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/2.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "72449f9a-476e-46ad-ab95-d9074ee5997e",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/3.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "48cc2993-cc99-4f3b-94eb-c8de7e2a1843",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/4.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "465b9cf6-f365-4f87-8006-b5e5a43b934d",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/5.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "769ba00c-34e3-4f6c-86b6-aa5c160628b7",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/6.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "a41f97ef-435e-413b-9f53-17f39f975e6e",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/1.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "05537798-1e47-45b0-804c-fe4fca404be9",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/2.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "1502df5f-e095-4524-b0b2-6f2a61b8a26a",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/3.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e408a1fa-9d73-4cbf-94f3-219997b165c9",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/4.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "b811e205-bd44-446b-8f4e-b70f5fd242df",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/5.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "2283f212-8d07-4630-96aa-092a024aa296",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/6.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "5b07dd27-3064-4548-8ec8-6395a2fa5ec8",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/1.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "f85f31b4-c0e3-4549-90b8-9f3f3bb79f2a",
+                      "url": "https://countryfarm.kr/assets/images/room/29720/3.webp",
+                      "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          },
+          {
+            "id": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "d7b3d2d0-1cec-41ac-9182-f10082dc98ef",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/1.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "08f0f256-c011-48ed-81cb-023ca8128c69",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/2.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e5ab62f7-6cf5-4b38-aaf7-572728f344bb",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/3.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "aebc65ab-1ccd-4767-8390-5fb96d257317",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/4.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "15fcbd3a-fbab-47ec-a707-a71d62dd3282",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/5.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "f35f12f1-6567-4e02-8a08-1c469c0e964e",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/6.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "c16f5aa6-71d7-4114-a019-77cf84d77af0",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/1.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "57309c60-31fc-449f-8e33-f58d5ec9b26c",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/2.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "03388722-8979-4a5b-8a31-9e748a923c6b",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/3.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "105f8559-b6e1-4eff-ae42-8c8577cbada3",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/4.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "94a2be36-07a9-4043-a101-815191bd89ad",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/5.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "94771f2d-59b3-45d1-8bba-fd5107c31497",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/6.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "1466de07-080d-49d2-9846-46a5552b4213",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/1.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "650aa3ab-3214-441f-839a-189395771b6d",
+                      "url": "https://countryfarm.kr/assets/images/room/29721/3.webp",
+                      "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          },
+          {
+            "id": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "c60ede30-453e-4c44-913e-6b1e6a5d2e5b",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/1.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "dff12242-75ae-4b47-962d-c4983c7c1d95",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/2.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "69874dde-3ee3-4328-9f58-36da9e9b4e14",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/3.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "aff5cc5e-2773-4f13-9e96-5eda13646174",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/4.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "4a27c97f-6c0b-406d-a328-89e81cfd6ced",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/5.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "80a377bf-d8e2-4a11-bd5a-f903d42b1e54",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/6.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "c7ea0f20-d849-4f78-bee8-dd232188db86",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/7.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "54fa01ad-5ded-4185-8a0e-8f3106ca347d",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/1.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "7b0983db-2472-49ca-9b86-229b9bd274a1",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/2.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "02f74e87-7ce2-44dc-8ade-8ae66d0e41e9",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/3.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "34178a87-0dc7-4cfd-8601-68376c97c61c",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/4.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "9ea222b7-cbb0-4fc3-94f5-5233d2f98396",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/5.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "8af9977d-e2bf-43ae-920d-ef89231c3fd1",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/6.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "6eac0b42-660f-415e-bca7-32bcf21faac2",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/7.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "ff1eef2b-8406-46d3-9e61-846e5b60090e",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/1.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "fc2244ba-0700-4d99-a120-13b0a68ec1d5",
+                      "url": "https://countryfarm.kr/assets/images/room/29722/3.webp",
+                      "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          },
+          {
+            "id": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "abe504d0-c593-4dbe-b773-e88dcf9f06b1",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/1.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e958a3b0-08e2-4c2f-bf3e-4bb751669700",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/2.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "6b2bfa91-6315-4013-9b1f-bba1603a6b07",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/3.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "3076f14c-2f82-4e7b-adfa-d77596cee5df",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/4.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "09dfe524-be44-4328-883e-06a952cb1b8b",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/5.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "9ed13132-2c2f-41b0-a8e0-a27964e56bfb",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/6.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "5012af56-dff1-4ee4-a177-ca6bad6a7522",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/7.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "7d7fbb9d-09e1-4736-8db9-624e5a2bbdb8",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/8.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "3a33a6c9-b7b4-4006-88aa-38a6349aa98e",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/9.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "2f591b54-6643-46df-a275-3503aca73313",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/10.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 9,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "8b08ed5e-5cd1-4f85-9e8a-4b4fee532a80",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/1.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "2d5225dc-cefe-428e-b0f5-c76cdac0a3b1",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/2.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "f7fac2af-23a4-441e-9ce7-37e224cccdef",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/3.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "d37967a0-d17d-4f54-a12d-09702e8854a6",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/4.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "1ab4a176-9cbe-4342-8f04-0a5339e1670e",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/5.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "44ab4bd0-6afd-4066-b162-e63587177a67",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/6.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "fa63ef7d-670a-48ff-a6fd-ed3f6046c4d5",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/7.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "50919b6a-0871-45c1-83cb-99a07811221e",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/8.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "cae925bb-a09c-47d7-95fb-3485a3420cf6",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/9.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "000f14c3-5628-4749-bc28-fa6ee9b11bd7",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/10.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 9,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "25a7974a-a8a8-42e0-abd5-05f5e2d6bf96",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/1.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 10,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "8c476505-2e0b-4888-8b09-dea5193f70de",
+                      "url": "https://countryfarm.kr/assets/images/room/29723/3.webp",
+                      "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+                      "sortOrder": 11,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          },
+          {
+            "id": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+            "sections": [
+              {
+                "hero": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "2104cd1f-34ac-4bf2-992a-589650ed77cb",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/1.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "0e657fa4-1538-4cf1-b71a-0b8b0883040a",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/2.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "09996d31-8824-4750-b0d1-eb7bdbf6ea11",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/3.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "04159b35-7cf5-4280-9a7d-6cac50bad871",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/4.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "b1f8a10e-8f3d-4226-a1c9-b7c4c0a0ad85",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/5.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "d2ce673c-1c1e-4a32-abe3-689a92182c45",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/6.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "5fb768aa-5eb0-4f80-a916-2be719f7eda7",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/7.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "6a933699-dc08-4625-ac34-e7eea7ef5fb3",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/8.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "bd6b27c6-f382-443d-88eb-7cf3cb8df0d2",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/9.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "8a203a9f-e37d-408a-b4c3-8d9d7a178054",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/10.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 9,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "d9de910e-8826-47f4-a20f-fa67e16b74ad",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/11.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 10,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "c310a5c8-ed56-4118-8414-daca8ace5695",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/12.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 11,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "b4ce37df-c229-4023-b868-881a75d2a002",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/13.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 12,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "0b6ea90b-2ea6-46ab-b290-6ded5d7d94b1",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/14.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 13,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "4154a2ab-47dd-4172-8b38-cbf2b2d096ed",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/15.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 14,
+                      "isSelected": true,
+                      "description": ""
+                    }
+                  ],
+                  "description": ""
+                },
+                "gallery": {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "afaa0d01-bf08-4fb7-87c0-bc16b75c4dc0",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/1.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 0,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "d4a98269-ccf4-47c5-89dd-353d83f533ea",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/2.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 1,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "5a9f9b0d-0d47-4d86-8650-01837f6b73fd",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/3.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 2,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "a954efc5-7ff8-4b24-802f-ce9482a7b39c",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/4.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 3,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "ff0e4f00-8230-4c9c-920b-3f14b77cd050",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/5.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 4,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "e90629bf-5017-4dad-bd45-041f668c6948",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/6.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 5,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "bf5ad8c2-9327-433c-8ff5-35d48e7a1f9c",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/7.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 6,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "1975a71f-4d8d-490c-abdc-bbdc7eaa9160",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/8.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 7,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "ca046662-1ee8-4623-928d-29b278a4965b",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/9.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 8,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "f48dac12-8e5e-4f16-94c2-59924114bf4e",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/10.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 9,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "6145efd9-e526-44c4-997b-3a464de40d09",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/11.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 10,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "9953daed-4895-47ff-8c90-2f8fdc5419e4",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/12.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 11,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "883cfb0c-e664-4be1-96fc-30309687efff",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/13.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 12,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "83a53129-777a-41c7-a93c-f61437848f4d",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/14.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 13,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "a6a4da68-9b25-45bb-8990-8b5d8ea979bc",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/15.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 14,
+                      "isSelected": true,
+                      "description": ""
+                    },
+                    {
+                      "id": "3dc306f4-5c44-44aa-b0be-100a698aa834",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/1.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 15,
+                      "isSelected": true,
+                      "description": "img_box"
+                    },
+                    {
+                      "id": "3f277763-751d-4e48-ae58-55e6ea14506b",
+                      "url": "https://countryfarm.kr/assets/images/room/29724/5.webp",
+                      "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+                      "sortOrder": 16,
+                      "isSelected": true,
+                      "description": "img_box"
+                    }
+                  ],
+                  "description": "당신만을 위한 특별한 휴식 공간\n제주 컨트리팜펜션입니다."
+                }
+              }
+            ]
+          }
+        ],
+        "facility": [ ],
+        "reservation": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b732-7eff-8880-e85eb7a0ca41",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/reservation_hero/1795518274269-zu4iqrpute.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b731-7666-bbfb-8cc45be06bad",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/reservation_hero/1795518274280-3l31aetwe0.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "about": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b72e-7e53-afd6-d42a3cd67749",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/reservation_about/1795518274342-0zz9qplkak.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b738-7350-a935-6f56588c1f22",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/reservation_about/1795518274499-889cm9t6db.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              }
+            }
+          ]
+        },
+        "nearbyAttractions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b740-7b2b-8be9-325358093917",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_hero/1795518274602-wzzpcxntq1.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "about": [
+                {
+                  "title": "커피박물관 바움",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b75a-7bd9-8263-a6a9bdc8d4d9",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518274618-o7ijq4cd72.webp",
+                      "sortOrder": 0,
+                      "description": "펜션에서 약 0.9km, 차량 약 3분 거리",
+                      "isSelected": true,
+                      "blockId": "3dcae7ff-ea45-4155-a9fa-ca585013f5dd"
+                    }
+                  ],
+                  "blockId": "3dcae7ff-ea45-4155-a9fa-ca585013f5dd",
+                  "description": "커피박물관 바움은 올레 2길이 지나는 성산의 대수산봉 아래 자락에 자리하고 있다. 바움은 독일어로 나무라는 뜻이며, 커피박물관을 방문하면 수 십 년간 민간인의 발길이 뜸했던 곳에서 자란 나무, 숲과 함께 다채로운 커피의 향을 즐길 수 있다. 1층은 각 나라의 원두부터 글라인드, 모카포트 등의 커피 도구를 전시하고 있는 박물관이다. 꼼꼼히 살펴보려면 꽤 많은 시간이 필요하며, 상식 이상의 커피 지식을 채울 수 있다. 또한 사전 신청을 통해 바리스타 체험을 할 수 있다. 2층은 카페로 운영되고 있으며 3층은 나무로 만든 데크와 의자가 있어 새소리를 들으며 커피향을 즐길 수 있다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "빛의벙커",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b75d-786c-944d-940eb2746d66",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518274739-ouvjhebts1.webp",
+                      "sortOrder": 1,
+                      "description": "펜션에서 약 1.1km, 차량 약 4분 거리",
+                      "isSelected": true,
+                      "blockId": "faf4bca9-27b9-4d38-80a5-c922fc8c041a"
+                    }
+                  ],
+                  "blockId": "faf4bca9-27b9-4d38-80a5-c922fc8c041a",
+                  "description": "태양이 뜨는 마을, 성산에 숨겨져 있던 벙커가 제주의 색을 고스란히 닮은 빛의 갤러리로 변모했다. 이곳은 국가 기간통신망을 운영하기 위한 해저 광케이블을 관리하던 약 900평 규모의 철근 콘크리트 건물이었다. 사용가치를 다해 잊혀가던 중 프랑스 몰입형 미디어아트 AMIEX를 활용할 수 있는 최적의 장소로 결정됐고, 프랑스 외에 최초로 제주에서 선을 보이게 됐다. 프로젝터를 통해 화려한 레이저 그래픽을 콘크리트 벽에 씌워 새로운 공간을 연출하는데, 이번 전시는 클로드 모네, 피에르 오귀스트 르누아르, 마르크 샤갈을 중심으로 그 들의 작품들이 벙커 내부를 가득 채운다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "광치기해변",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b760-72d8-b96d-d8cdc220658a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518274736-5v0f3vvhfq.webp",
+                      "sortOrder": 2,
+                      "description": "펜션에서 약 4km, 차량 약 10분 거리",
+                      "isSelected": true,
+                      "blockId": "92e970e8-b65a-45af-a1ab-b0ff4cd752c7"
+                    }
+                  ],
+                  "blockId": "92e970e8-b65a-45af-a1ab-b0ff4cd752c7",
+                  "description": "성산일출봉에서 섭지코지로 향하는 길목에 있는 광치기해변은 제주올레 1코스의 마지막이자 2코스가 시작되는 곳이다. 펄펄 끓던 용암이 바다와 만나 빠르게 굳어지며 형성된 지질구조가 특징이며, 특히 썰물 때는 바닷물에 가려있던 비경들이 속속들이 들어나 숨은 비경을 선사한다. 용암 지질과 녹색 이끼가 연출하는 장관은 전 세계 어디서도 볼 수 없는 풍경을 자아내어 많은 사진 작가들이 찾는 사진 명소이기도 하다. 특히 성산일출봉 옆으로 뜨는 일출을 한 프레임에 담을 수 있어 연말연시에 많은 사람들이 찾는다. 광치기해변의 모래는 현무암의 풍화작용으로 오랜 세월에 걸쳐 만들어진 입자로, 검은 색을 띄는 것이 특징이다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "신양해수욕장",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b764-7afe-a218-5e018a14eca2",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518274905-ma7rgouazz.webp",
+                      "sortOrder": 3,
+                      "description": "펜션에서 약 5.6km, 차량 약 12분 거리",
+                      "isSelected": true,
+                      "blockId": "c61820da-745a-45f0-9ee3-9876466369f1"
+                    }
+                  ],
+                  "blockId": "c61820da-745a-45f0-9ee3-9876466369f1",
+                  "description": "섭지코지는 성산일출봉과 함께 제주도 동쪽의 대표 관광지로 '코지'는 바다로 돌출되어 나온 지형을 뜻하는 '곶'의 제주 방언이다. 제주도 바람의 언덕이자, 많은 영화나 드라마, 광고 촬영지로 이용되면서 국내는 물론 해외 관광객들의 발길이 끊이지 않고 있다. 이곳에 가면 성산일출봉과 바다가 어우러진 멋진 풍광과 함께 봄에는 유채꽃, 가을에는 억새를 감상할 수 있다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "성산일출봉",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b769-7c5e-bfd7-f30ea73d5a38",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518274968-auvax6n92y.webp",
+                      "sortOrder": 4,
+                      "description": "펜션에서 약 5.8km, 차량 약 12분 거리",
+                      "isSelected": true,
+                      "blockId": "502043da-fcce-478b-9101-07eb9f553aaa"
+                    }
+                  ],
+                  "blockId": "502043da-fcce-478b-9101-07eb9f553aaa",
+                  "description": "성산일출봉은 제주도의 다른 오름들과는 달리 마그마가 물속에서 분출하면서 만들어진 수성화산체다. 화산활동시 분출된 뜨거운 마그마가 차가운 바닷물과 만나면서 화산재가 습기를 많이 머금어 끈끈한 성질을 띄게 되었고, 이것이 층을 이루면서 쌓인 것이 성산일출봉이다. 바다 근처의 퇴적층은 파도와 해류에 의해 침식되면서 지금처럼 경사가 가파른 모습을 띄게 되었다. 생성 당시엔 제주 본토와 떨어진 섬이었는데, 주변에 모래와 자갈등이 쌓이면서 간조 때면 본토와 이어지는 길이 생겼고, 1940년엔 이곳에 도로가 생기면서 현재는 육지와 완벽하게 연결되어 있다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                },
+                {
+                  "title": "섭지코지",
+                  "images": [
+                    {
+                      "id": "01a20d3a-b769-786f-9f1e-40a49f933f3a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/nearby_attractions_about/1795518275104-qeapcksxz4.webp",
+                      "sortOrder": 5,
+                      "description": "펜션에서 약 7.3km, 차량 약 15분 거리",
+                      "isSelected": true,
+                      "blockId": "591ba52d-48dc-4343-8067-f377ffff840c"
+                    }
+                  ],
+                  "blockId": "591ba52d-48dc-4343-8067-f377ffff840c",
+                  "description": "제주 동부 해안에 볼록 튀어나온 섭지코지는 성산 일출봉을 배경으로한 해안 풍경이 일품이다. 들머리의 신양해변백사장, 끝머리 언덕위 평원에 드리워진 유채밭, 여유롭게 풀을 뜯는 제주조랑말들, 바위로 둘러친 해안절벽과 우뚝 치솟은 전설 어린 선바위 등은 전형적인 제주의 아름다움을 만날 수 있다. 특히 제주의 다른 해안과는 달리 송이라는 붉은 화산재로 되어 있고, 밀물과 썰물에 따라 물속에 잠겼다가 일어서는 기암괴석들은 어디에서도 볼 수 없는 자연의 수석 전시회를 연출한다.\n(자료출처 : 대한민국 구석구석 - korean.visitkorea.or.kr)"
+                }
+              ],
+              "enabled": true
+            }
+          ]
+        },
+        "layoutMap": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b787-768b-913e-f47be5d1b5a7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/layout_map_hero/1795518275059-jk8h59ue8w.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b78c-76d0-8912-f9e23920a853",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/layout_map_hero/1795518275075-2bkssc839h.webp",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b78c-7522-9940-7e1fb9a02329",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/layout_map_hero/1795518275090-yi519h9ibe.webp",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a20d3a-b78f-7d0e-be6c-dcc740da1db6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/layout_map_hero/1795518275272-h1fa7rnsf5.webp",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "about": {
+                "title": "",
+                "images": [
+                  {
+                    "id": "01a20d3a-b795-7401-af1e-7bbf9c1d7158",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/layout_map_about/1795518275264-k6hqqoia6q.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
+                "description": ""
+              },
+              "enabled": true
+            }
+          ]
+        },
+        "landing": {
+          "sections": [ ]
+        }
+      },
+      "popup": {
+        "popups": [ ]
+      },
+      "theme": {
+        "font": {
+          "koMain": {
+            "cdn": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css",
+            "key": "pretendard",
+            "woff2": null,
+            "family": "Pretendard"
+          },
+          "koSub": {
+            "cdn": "https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css",
+            "key": "pretendard",
+            "woff2": null,
+            "family": "Pretendard"
+          },
+          "enMain": null
+        },
+        "color": null
+      },
+      "property": {
+        "name": "제주 컨트리팜펜션",
+        "images": [
+          {
+            "id": "01a20d3a-b795-7f3e-b2bd-32bfd6602e01",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275335-0ldgson8mg.webp",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a20d3a-b7ba-7eba-9f61-3b1ef4ae002a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275370-m27kh3j0eq.webp",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a20d3a-b7c1-70bb-a1ee-cbcb4f2e34ad",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275661-v08x10e52k.webp",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a20d3a-b7ba-7e64-9ff0-1edd77fc2c9b",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275670-192r58qc7o.webp",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a20d3a-b7c0-739a-9c71-be102e603378",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275678-inoqvdbr55.webp",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a20d3a-b7c2-7c7f-9f8d-56dbb207d8b3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/property_exterior/1795518275723-e4tffj5pc2.webp",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          }
+        ],
+        "nameEn": "CountryFarm"
+      },
+      "roomtypes": [
+        {
+          "id": "f437228d-d551-49f0-aa79-09bd062d62e5",
+          "name": "Small Room",
+          "images": [
+            {
+              "id": "01a20d3a-b7cb-7a43-a974-433fee9a89cd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518275817-yu79gtitch.webp",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b7ed-7899-a1f4-487baa82bfdb",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518275925-zieaa8dku5.webp",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b7e7-7e42-9eca-575e4438d300",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518275993-vn67iumtf3.webp",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b7f5-7494-b12f-c2c751f981fe",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276025-dxus3grg86.webp",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b7fd-74cf-b726-ec17098ab80d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276123-9yipnopwx3.webp",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b7fe-7bec-8619-79a4383d9f07",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276235-dmpkpuf7xc.webp",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b7f4-7bef-bb84-30d609cfe297",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276293-s324rv66ll.webp",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b817-7d45-94d3-e49bd44ca80b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276360-fdww99qvws.webp",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b827-725f-a90f-68b07ae909f3",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518276368-ka0uq26hd5.webp",
+              "sortOrder": 0,
+              "description": "",
+              "isSelected": true,
+              "blockId": "f437228d-d551-49f0-aa79-09bd062d62e5",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+          "name": "Big Room 101호",
+          "images": [
+            {
+              "id": "01a20d3a-b81e-7e94-b09a-12e4661a9c2c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518276386-1a552x1hjx.webp",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b82d-7b98-839f-8c3f36d6b6ff",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276502-08wbdpx5rv.webp",
+              "sortOrder": 7,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b835-7296-be51-9b295f925544",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276820-s7vht72bmc.webp",
+              "sortOrder": 8,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b838-7843-8719-ac52a5c28dbe",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276800-bj5xn6l3no.webp",
+              "sortOrder": 9,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b840-7c17-85b2-636f0f73cb5d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276890-77f4fbk77y.webp",
+              "sortOrder": 10,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b86b-7394-a92e-4cceb83925c7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276908-5hlg6d0do7.webp",
+              "sortOrder": 11,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b876-70f5-acc4-8fd30029f7c0",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518276978-umpkxgyorc.webp",
+              "sortOrder": 12,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b86b-77d7-bd6e-08232fca14c3",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518277089-sp2600s6xg.webp",
+              "sortOrder": 1,
+              "description": "",
+              "isSelected": true,
+              "blockId": "2dc6e854-77f3-456a-98e1-bc3a61d8cc3b",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+          "name": "Big Room 102호",
+          "images": [
+            {
+              "id": "01a20d3a-b879-7b6f-9780-42c63168146a",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518277169-uknc5tvoyi.webp",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b87b-7d10-8d2e-a27f65d260be",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277226-64sg77vtfk.webp",
+              "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b87b-7c4d-904a-cf3900d5a05d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277350-thb7kh1b8m.webp",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b894-7caf-ad6a-2ec29be13f76",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277391-7wkd1231eh.webp",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b89c-7c38-9956-9637221ec203",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277428-3mgp4ka5k3.webp",
+              "sortOrder": 16,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8c5-7c72-aae8-7551c563c629",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277501-d6caluak21.webp",
+              "sortOrder": 17,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8c4-79ea-a208-09d213c02e79",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277557-9l4hurisdh.webp",
+              "sortOrder": 18,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8d2-7489-bf65-7844b959c042",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518277551-a9zml1tqk5.webp",
+              "sortOrder": 2,
+              "description": "",
+              "isSelected": true,
+              "blockId": "4f65b75c-f886-4a8c-a74f-19026c27f2e0",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+          "name": "Big Room 103호",
+          "images": [
+            {
+              "id": "01a20d3a-b8d2-7e5f-9eb0-a455287644b8",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518277761-7txfreauu7.webp",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b8bd-7fdd-9a68-5404c71dc2db",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277794-r8rathazpn.webp",
+              "sortOrder": 19,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8c5-7847-a590-6cb20864ce0b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277794-0g2x41fnbw.webp",
+              "sortOrder": 20,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8eb-7859-8b0d-4800f5d319c8",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518277937-60xj1srlx1.webp",
+              "sortOrder": 21,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8f6-7e38-a024-5feaec8ef9cb",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278113-d4ydrrvwmp.webp",
+              "sortOrder": 22,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b94e-7af6-abfe-795c6d605617",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278126-lxdmdvecm3.webp",
+              "sortOrder": 23,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b8f1-7357-9fcb-cfef720fad9b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278154-ygma8eclu4.webp",
+              "sortOrder": 24,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b95a-7411-8cf2-28218f07ca09",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278371-58rcsj4o6n.webp",
+              "sortOrder": 25,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b95c-75a2-ba4b-f4b55aeb487c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518278311-hjf8q44rro.webp",
+              "sortOrder": 3,
+              "description": "",
+              "isSelected": true,
+              "blockId": "e8de5e4f-0b00-4543-bcab-9a7c9f9d921c",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+          "name": "Star small room",
+          "images": [
+            {
+              "id": "01a20d3a-b914-7a26-9b50-96a331ccb9d7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518278328-6hze4l9ggg.webp",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b988-7ee1-bd37-ad9a7b25daa7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278467-qdydwf137f.webp",
+              "sortOrder": 26,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b943-7ef0-a77a-b5265e341848",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278481-zmkvh5b5d5.webp",
+              "sortOrder": 27,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b98c-765f-990e-91627cf9fd89",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278662-lf79dtybg6.webp",
+              "sortOrder": 28,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b96c-7ab6-aaf0-7b69f2a7c50c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278767-5gg7zxttzl.webp",
+              "sortOrder": 29,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9a2-715f-9e39-dc2f238c513d",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278784-rlw79nyii3.webp",
+              "sortOrder": 30,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b994-7a4c-a15b-65b671c1fc85",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518278953-vsbwsvalms.webp",
+              "sortOrder": 31,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9ac-7784-8866-ae1bd98e30b7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279054-7hw1m9w3wu.webp",
+              "sortOrder": 32,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9af-7b56-9566-0d4b9bd7beb4",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279052-wkvy3nz2yo.webp",
+              "sortOrder": 33,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9b1-76dc-ab8e-5d2be8e94a96",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279072-9yc0gj0zw6.webp",
+              "sortOrder": 34,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9c5-79a8-9e1a-af5a31466945",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279153-mztq3rhpx0.webp",
+              "sortOrder": 35,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9c5-76ca-9d9d-e69735cf5da6",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518279263-vfrkhgqk6q.webp",
+              "sortOrder": 4,
+              "description": "",
+              "isSelected": true,
+              "blockId": "ecfa8bb4-8907-457b-986f-4a024501d3fe",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        },
+        {
+          "id": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+          "name": "Star big room",
+          "images": [
+            {
+              "id": "01a20d3a-b9d3-7e61-b5d8-59cfe4dc22e4",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_thumbnail/1795518279306-j8v3du6v9z.webp",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_thumbnail"
+            },
+            {
+              "id": "01a20d3a-b9f0-7443-8722-246a39a98f0b",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279375-fl2uepfb4t.webp",
+              "sortOrder": 36,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9d9-711c-82e7-dcc0e9bed26e",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279457-ccxl406jii.webp",
+              "sortOrder": 37,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9f0-71aa-b201-4464816ad3e9",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279596-hmz8v7p11j.webp",
+              "sortOrder": 38,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9f0-719b-bdb1-7192f834d3cd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279613-15hwdxjogb.webp",
+              "sortOrder": 39,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9fb-7dd0-8706-392dc625ac3c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279751-h7wpitsy88.webp",
+              "sortOrder": 40,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-b9ff-79f6-b4d1-7ebd1df853e2",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279783-ve6aokg4oq.webp",
+              "sortOrder": 41,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba0e-7078-aadc-532226c8d383",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279789-ol6ua1d4h6.webp",
+              "sortOrder": 42,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba1b-72e2-a550-68ac783a572e",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518279882-5cdk6ba5aj.webp",
+              "sortOrder": 43,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba25-7805-9a29-fbd049e3e38c",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280032-5ziixbytfk.webp",
+              "sortOrder": 44,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba22-77f4-be25-ceacc44208bd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280135-21upm5g7kv.webp",
+              "sortOrder": 45,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba3d-7ff3-9f15-ff7258a95c98",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280152-fukh6zbk17.webp",
+              "sortOrder": 46,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba2a-7353-965f-d117e777abcd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280213-w827wiuu4x.webp",
+              "sortOrder": 47,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba53-76c0-89d9-b158cbd988fd",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280248-9rlwnao54a.webp",
+              "sortOrder": 48,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba4c-7c6c-bd43-c056c7495be7",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280336-z9x81o9k5s.webp",
+              "sortOrder": 49,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba55-723f-adf1-5d7fb15a0e66",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_interior/1795518280462-qi0z4dvgps.webp",
+              "sortOrder": 50,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_interior"
+            },
+            {
+              "id": "01a20d3a-ba69-7186-9c3e-92957f011623",
+              "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a20d3a-87b7-703b-8d97-44ab552789e3/roomtype_exterior/1795518280450-lruz6y6bpo.webp",
+              "sortOrder": 5,
+              "description": "",
+              "isSelected": true,
+              "blockId": "595e6b5f-9885-4ba9-af02-c806344c03d5",
+              "category": "roomtype_exterior"
+            }
+          ],
+          "nameEn": "",
+          "groupName": ""
+        }
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
+    }
+  }
+}
